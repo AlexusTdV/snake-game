@@ -41,7 +41,7 @@ npm -v
 
 ```bash
 # 1. Склонировать репозиторий
-git clone https://github.com/ВАШ_ЛОГИН/snake-game.git
+git clone https://github.com/AlexusTdV/snake-game.git
 cd snake-game
 
 # 2. Установить зависимости
